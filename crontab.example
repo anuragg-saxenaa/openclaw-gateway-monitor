@@ -1,0 +1,1 @@
+*/5 * * * * cd /tmp/build-openclaw-gateway-monitor && /usr/bin/env python3 monitor.py >> /tmp/build-openclaw-gateway-monitor/cron.log 2>&1
